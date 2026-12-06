@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="670" viewBox="0 0 560 670" role="img" aria-labelledby="title desc">
+  <title id="title">Geometric placeholder for portrait photograph</title>
+  <desc id="desc">Abstract muted illustration of octagonal geometry, suitable as a temporary profile image.</desc>
+  <rect width="560" height="670" fill="#E9EEEC"/>
+  <path d="M0 670L560 75V670Z" fill="#E1E8E6"/>
+  <g transform="translate(280 319)" fill="none" stroke="#48647C" stroke-linejoin="round">
+    <path d="M-74 -184H74L184 -74V74L74 184H-74L-184 74V-74Z" stroke-width="6"/>
+    <path d="M-74 -184L74 184M74 -184L-74 184M-184 -74L184 74M-184 74L184 -74" stroke-width="2" opacity=".28"/>
+    <circle r="21" fill="#48647C" stroke="none"/>
+  </g>
+  <text x="280" y="585" text-anchor="middle" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans CJK JP, sans-serif" font-size="17" letter-spacing="4" fill="#5F7984">GEOMETRY</text>
+</svg>

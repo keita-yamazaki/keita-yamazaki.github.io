@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Quiet Geometry octagon</title>
+  <rect width="128" height="128" rx="25" fill="#21364C"/>
+  <g fill="none" stroke="#FAFAF7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M46 22H82L106 46V82L82 106H46L22 82V46Z" stroke-width="3.3"/>
+    <path d="M46 22L82 106M82 22L46 106M22 46L106 82M22 82L106 46" stroke-width="1.1" opacity=".43"/>
+    <circle cx="64" cy="64" r="7" fill="#FAFAF7" stroke="none"/>
+  </g>
+</svg>

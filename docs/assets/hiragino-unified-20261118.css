@@ -1,0 +1,28 @@
+/* Quiet Geometry unified typography, 2026-11-18.
+   A versioned CSS file is used to bypass browsers' cached Quarto styles.
+   It overrides the Litera theme's serif paragraphs/headings/navbar text,
+   without changing MathJax, Bootstrap icon fonts, or monospace code. */
+:root {
+  --quiet-unified-font: "Hiragino Sans", "Hiragino Kaku Gothic ProN",
+    "Yu Gothic", "Noto Sans CJK JP", "Noto Sans", Arial, sans-serif;
+  --bs-body-font-family: var(--quiet-unified-font);
+}
+html, body,
+body p, body li, body dt, body dd, body blockquote,
+body th, body td, body label,
+body h1, body h2, body h3, body h4, body h5, body h6,
+body .h1, body .h2, body .h3, body .h4, body .h5, body .h6,
+body .navbar, body .navbar-brand, body .navbar-title, body .nav-link,
+body .site-shell, body .page-shell,
+body .hero-copy, body .hero-description, body .page-heading,
+body .profile-summary, body .profile-summary p:first-child,
+body .topic-card h3, body .content-section h3,
+body .content-section ol[reversed],
+body .quarto-page-footer, body .nav-footer,
+body .inline-language-switch,
+body .lead, body .entry, body .entry-title, body .entry-meta,
+body .bslib-value-box .value-box-title,
+body .bslib-value-box .value-box-value,
+body .accordion .accordion-header {
+  font-family: var(--quiet-unified-font) !important;
+}
